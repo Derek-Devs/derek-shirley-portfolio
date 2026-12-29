@@ -3,9 +3,9 @@ export const site = {
   url: "https://derekdevs.com",
   title: "Derek Shirley | Marketing Measurement & Analytics Engineering",
   description:
-    "Derek Shirley helps marketing teams see what’s working and where to spend next, with attribution, mix models, experiments and forecasts on dbt and Snowflake.",
+    "Derek Shirley helps marketing teams see what’s working and where to spend next, with attribution, experiments and forecasts on dbt and Snowflake.",
   ogDescription:
-    "Derek Shirley helps marketing teams see what’s working and where to spend next, with attribution, mix models, experiments and forecasts on dbt and Snowflake.",
+    "Derek Shirley helps marketing teams see what’s working and where to spend next, with attribution, experiments and forecasts on dbt and Snowflake.",
   email: "derek@derekdevs.com",
   location: "Dallas-Fort Worth, Texas",
   github: "https://github.com/Derek-Devs",
